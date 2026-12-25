@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloom Bar Bedford — Concept Florist & Gift Shop</title>
+<meta name="description" content="Independent concept demo website for Bloom Bar Bedford: fresh bouquets, locally made gifts and creative workshops at Bedford Railway Station. Not affiliated with or endorsed by Bloom Bar.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='35' r='22' fill='%23d94f6a'/><circle cx='32' cy='55' r='18' fill='%23e8833a'/><circle cx='68' cy='55' r='18' fill='%235b2340'/><circle cx='50' cy='52' r='10' fill='%23f2c14e'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="concept-bar">Independent concept demo — not affiliated with or endorsed by Bloom Bar. Prices, checkout and forms are demo-only.</div>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Bloom Bar concept home"><span class="brand-mark" aria-hidden="true">✿</span><span>Bloom Bar<em>Bedford · concept</em></span></a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#shop">Shop</a><a href="#occasions">Occasions</a><a href="#workshops">Workshops</a><a href="#about">Our purpose</a><a href="#visit">Visit</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <button id="wishBtn" class="icon-btn" aria-label="Open wishlist">♡ <span id="wishCount">0</span></button>
+    <button id="cartBtn" class="icon-btn" aria-label="Open cart">Basket <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Bedford Railway Station · 4pm–8pm</p>
+    <h1>Flowers for the journey home.</h1>
+    <p class="lede">Fresh bouquets, locally made gifts and creative workshops — a modern florist bringing together flowers, wellbeing, creativity and community in Bedford.</p>
+    <div class="cta-row"><a class="btn primary" href="#shop">Browse the demo shop</a><a class="btn ghost" href="#workshops">Explore workshops</a></div>
+    <ul class="hero-points"><li>Occasion bouquets</li><li>Local skincare, perfume &amp; candles</li><li>Creative workshops</li></ul>
+  </div>
+  <figure class="hero-media"><img src="assets/hero.jpg" alt="AI-generated concept photo of a coral and magenta hand-tied bouquet with plum ribbon"><figcaption>AI-generated concept imagery — not Bloom Bar’s actual products.</figcaption></figure>
+</section>
+
+<section id="shop" class="section">
+  <div class="section-head"><div><p class="eyebrow">Demo shop</p><h2>Bouquets &amp; gifts, ready to pre-order</h2></div>
+  <p>Concept catalogue showing how commuters could reserve flowers before the evening train. All prices are demo prices.</p></div>
+  <div class="shop-tools">
+    <label class="search">Search <input id="search" type="search" placeholder="Try “roses” or “candle”" aria-label="Search products"></label>
+    <div class="filters" role="group" aria-label="Filter products">
+      <button data-filter="all" class="active">All</button><button data-filter="bouquets">Bouquets</button><button data-filter="gifts">Gifts</button><button data-filter="occasions">Occasions</button>
+    </div>
+  </div>
+  <div id="grid" class="grid" aria-live="polite"></div>
+  <p id="empty" class="empty" hidden>No demo products match that search. Try “bouquet”.</p>
+</section>
+
+<section id="occasions" class="section tint">
+  <p class="eyebrow">An inclusive floral calendar</p><h2>Every celebration, in bloom</h2>
+  <p class="wide">Bloom Bar’s reported calendar reflects Bedford’s diverse community — from Diwali flowers to Chinese New Year-inspired bouquets, Ramadan posies, Eid designs, Valentine’s Day and International Women’s Day.</p>
+  <div class="occasion-row">
+    <article><span>🪔</span><h3>Diwali</h3><p>Festival flowers supplied locally.</p></article>
+    <article><span>🧧</span><h3>Chinese New Year</h3><p>Inspired seasonal bouquets.</p></article>
+    <article><span>🌙</span><h3>Ramadan &amp; Eid</h3><p>Posies and gifting designs.</p></article>
+    <article><span>💐</span><h3>Valentine’s &amp; IWD</h3><p>Occasion bouquets with meaning.</p></article>
+  </div>
+</section>
+
+<section id="workshops" class="section split">
+  <figure><img src="assets/workshop.jpg" alt="AI-generated concept photo of hands arranging flowers at a workshop table"><figcaption>AI-generated concept imagery — not an actual Bloom Bar workshop.</figcaption></figure>
+  <div><p class="eyebrow">Creative workshops</p><h2>Learn floristry, make something to take home</h2>
+  <p>Bloom Bar runs a variety of creative workshops where people learn floristry skills and spend time together. In this concept, workshop dates and booking would live here instead of only on Instagram.</p>
+  <ul class="ticks"><li>Seasonal bouquet-making sessions</li><li>Group and community bookings</li><li>School PSHE-linked creative activity</li></ul>
+  <a class="btn primary" href="#contact">Ask about a workshop</a></div>
+</section>
+
+<section id="about" class="section split reverse">
+  <div><p class="eyebrow">Our purpose</p><h2>It’s not just flowers that are encouraged to bloom — it’s people, too.</h2>
+  <p>Reported coverage describes Bloom Bar employing young people with SEND and young people who have found mainstream education challenging, channelling individual strengths into creative and practical roles, with experienced local florists passing on their skills.</p>
+  <p>This concept puts that story at the centre of the website — the reason a customer chooses Bloom Bar over a generic bouquet checkout.</p></div>
+  <figure><img src="assets/gifts.jpg" alt="AI-generated concept photo of a candle, perfume, skincare jar, gift box and small posy"><figcaption>AI-generated concept imagery of locally made gift ideas.</figcaption></figure>
+</section>
+
+<section id="visit" class="section tint">
+  <p class="eyebrow">Find Bloom Bar</p><h2>On your way home, and beyond</h2>
+  <div class="visit-grid">
+    <article><h3>Bedford Railway Station</h3><p>Ashburnham Road, Bedford MK40 1DS</p><p><strong>4pm–8pm</strong> for the rest of 2026; hours reviewed in January 2027.</p></article>
+    <article><h3>Bromham Mill</h3><p>Bridge End, Bromham, Bedford MK43 8LP</p><p>Last Saturday of every month.</p></article>
+    <article><h3>Solace Pilates, Wootton</h3><p>Flower supply during the last week of each month.</p><p>Follow @bloom_bar_bedford for updates.</p></article>
+  </div>
+</section>
+
+<section class="section faq">
+  <p class="eyebrow">FAQ</p><h2>Good to know</h2>
+  <details><summary>Where is Bloom Bar?</summary><p>At Bedford Railway Station (MK40 1DS), 4pm–8pm for the rest of 2026, plus Bromham Mill on the last Saturday of each month.</p></details>
+  <details><summary>How do I hear about workshops?</summary><p>Workshop dates are shared on Instagram @bloom_bar_bedford, or by emailing bloombarbedford@gmail.com.</p></details>
+  <details><summary>Can I order on this website?</summary><p>Not yet — this is an independent concept demo. The basket and checkout show how pre-ordering could work; no real payment is taken.</p></details>
+</section>
+
+<section id="contact" class="section split">
+  <div><p class="eyebrow">Contact</p><h2>Ask about flowers, gifts or workshops</h2>
+  <p>Public contact from reporting: <a href="mailto:bloombarbedford@gmail.com">bloombarbedford@gmail.com</a> · Instagram @bloom_bar_bedford.</p>
+  <p class="note">Demo form: it validates in your browser and does not send anything.</p></div>
+  <form id="contactForm" novalidate>
+    <label>Name <input name="name" required autocomplete="name"></label>
+    <label>Email <input name="email" type="email" required autocomplete="email"></label>
+    <label>I’m interested in <select name="topic"><option>Bouquet pre-order</option><option>Workshop</option><option>Local gifts</option><option>Community / schools</option></select></label>
+    <label>Message <textarea name="message" rows="4" required></textarea></label>
+    <p id="formMsg" role="status"></p>
+    <button class="btn primary" type="submit">Send demo enquiry</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><strong>Bloom Bar Bedford — concept website</strong></p>
+  <p>Independent concept demo — not affiliated with or endorsed by Bloom Bar. Built by Muhammad Sufyan as a design concept. Imagery is AI-generated concept photography, not the business’s actual products, premises or people. Demo prices only; no real checkout or payment.</p>
+  <p>Sources: Love Bedford (9 Dec 2026) and TrendLife Magazine reporting on Bloom Bar at Bedford Railway Station.</p>
+</footer>
+
+<div id="drawer" class="drawer" aria-hidden="true" role="dialog" aria-label="Basket and wishlist">
+  <div class="drawer-head"><h2 id="drawerTitle">Basket</h2><button id="closeDrawer" aria-label="Close">✕</button></div>
+  <div id="drawerBody"></div>
+  <div id="drawerFoot"></div>
+</div>
+<div id="overlay" hidden></div>
+
+<dialog id="modal"><button id="closeModal" aria-label="Close product">✕</button><div id="modalBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
